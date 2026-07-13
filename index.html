@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio profesional de Hilder Lara, estudiante de Ingeniería de Sistemas y desarrollador frontend especializado en experiencias premium, accesibles y de alto rendimiento." />
+    <meta name="keywords" content="Hilder Lara, LaraTek, portafolio, frontend, ingeniería de sistemas, React, JavaScript, diseño web" />
+    <meta property="og:title" content="LaraTek | Portafolio Profesional" />
+    <meta property="og:description" content="Portafolio de Hilder Lara. Desarrollo moderno, diseño premium y ejecución técnica de alto nivel." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/profile.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LaraTek | Portafolio Profesional" />
+    <meta name="twitter:description" content="Portafolio premium de Hilder Lara." />
+    <meta name="twitter:image" content="assets/images/profile.svg" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="canonical" href="https://laratek.dev/" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hilder Lara",
+        "jobTitle": "Estudiante de Ingeniería de Sistemas",
+        "url": "https://laratek.dev/",
+        "sameAs": [
+          "https://github.com/",
+          "https://www.linkedin.com/"
+        ],
+        "knowsAbout": [
+          "Frontend Development",
+          "Backend Development",
+          "Cloud",
+          "IoT",
+          "Cybersecurity"
+        ]
+      }
+    </script>
+    <title>LaraTek | Portafolio Profesional</title>
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="aurora-bg" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="navbar glass-card" aria-label="Navegación principal">
+        <a class="logo" href="#inicio" aria-label="Ir al inicio">
+          <span class="logo-mark">L</span>
+          <span class="logo-text-wrapper">
+            <span class="logo-text">LaraTek</span>
+            <span class="logo-copy">Frontend • Design • Growth</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#sobre-mi" class="nav-link active">Sobre mí</a>
+          <a href="#enfoque" class="nav-link">Enfoque</a>
+          <a href="#proceso" class="nav-link">Proceso</a>
+          <a href="#habilidades" class="nav-link">Habilidades</a>
+          <a href="#proyectos" class="nav-link">Proyectos</a>
+          <a href="#estadisticas" class="nav-link">Estadísticas</a>
+          <a href="#contacto" class="nav-link">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell reveal-section" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow reveal-item">Ingeniería de Sistemas • Frontend • Product Mindset</p>
+          <h1 class="hero-title reveal-item">Construyo experiencias web que dejan huella.</h1>
+          <div class="typing-wrapper reveal-item">
+            <span class="typing-text" id="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+          <p class="hero-description reveal-item">
+            Soy Hilder Lara, estudiante de Ingeniería de Sistemas enfocado en crear productos web modernos, rápidos y visualmente extraordinarios con una mentalidad de ingeniería disciplinada.
+          </p>
+          <p class="hero-note reveal-item">
+            Construyo interfaces con intención, claridad y presencia. Mi foco es transformar ideas en experiencias web rápidas, elegantes y útiles.
+          </p>
+          <div class="hero-actions reveal-item">
+            <a class="btn btn-primary" href="assets/cv/Hilder-Lara-CV.pdf" download>Descargar CV</a>
+            <a class="btn btn-secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-secondary" href="#contacto">Contactar</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-item">
+          <div class="profile-frame glass-card">
+            <div class="profile-glow"></div>
+            <img src="assets/images/foto.jpeg" alt="Foto real de Hilder Lara" loading="eager" />
+          </div>
+          <div class="hero-metrics glass-card">
+            <div class="metric-chip">UI/UX</div>
+            <div class="metric-chip">Performance</div>
+            <div class="metric-chip">Product Thinking</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell reveal-section" id="sobre-mi">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Sobre mí</p>
+          <h2>Historia, enfoque y ambición profesional.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="glass-card about-story reveal-item">
+            <h3>Mi rumbo</h3>
+            <p id="about-story"></p>
+            <div class="about-goals">
+              <div>
+                <span>Objetivo</span>
+                <p id="about-goal"></p>
+              </div>
+              <div>
+                <span>Especialidades</span>
+                <div id="about-specialties" class="chip-list"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card timeline-card reveal-item">
+            <h3>Timeline interactivo</h3>
+            <div id="about-timeline" class="timeline"></div>
+          </article>
+
+          <article class="glass-card achievements-card reveal-item">
+            <h3>Certificaciones y logros</h3>
+            <div id="about-certifications" class="cert-card-list"></div>
+            <div id="about-achievements" class="achievement-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell reveal-section" id="enfoque">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Qué aporto</p>
+          <h2>Mi enfoque para construir experiencias de alto valor.</h2>
+        </div>
+        <div id="approach-grid" class="approach-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="proceso">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Proceso</p>
+          <h2>Cómo convierto una idea en una experiencia confiable y elegante.</h2>
+        </div>
+        <div id="process-grid" class="process-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="habilidades">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Skills</p>
+          <h2>Capacidades organizadas por dominio.</h2>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="proyectos">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Proyectos</p>
+          <h2>Portafolio técnico y visual de excelencia.</h2>
+        </div>
+        <div class="controls-row reveal-item">
+          <div id="project-filters" class="filter-list" aria-label="Filtros de proyectos"></div>
+        </div>
+        <div id="project-grid" class="project-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="estadisticas">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Estadísticas</p>
+          <h2>Impacto técnico, creatividad y disciplina.</h2>
+        </div>
+        <div id="stats-grid" class="stats-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="experiencia">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Experiencia</p>
+          <h2>Trayectoria formativa y evolución profesional.</h2>
+        </div>
+        <div id="experience-timeline" class="experience-timeline"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="certificaciones">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Certificaciones</p>
+          <h2>Credenciales y reconocimiento técnico.</h2>
+        </div>
+        <div id="certification-grid" class="certification-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="testimonios">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Testimonios</p>
+          <h2>Demostración visual de un componente premium.</h2>
+        </div>
+        <div id="testimonial-grid" class="testimonial-grid"></div>
+      </section>
+
+      <section class="section-shell reveal-section" id="contacto">
+        <div class="section-heading reveal-item">
+          <p class="section-tag">Contacto</p>
+          <h2>Hablemos de oportunidades, producto y crecimiento.</h2>
+        </div>
+        <div class="contact-layout">
+          <article class="glass-card contact-card reveal-item">
+            <h3>Disponible para:</h3>
+            <p>Si buscas alguien con criterio visual, rigor técnico y enfoque en producto, este es el punto de partida.</p>
+            <ul class="contact-list">
+              <li>Prácticas profesionales</li>
+              <li>Oportunidades laborales</li>
+              <li>Proyectos frontend</li>
+              <li>Colaboraciones de producto</li>
+            </ul>
+          </article>
+
+          <form class="glass-card contact-form reveal-item" id="contact-form" novalidate>
+            <label>
+              <span>Nombre</span>
+              <input id="name" name="name" type="text" placeholder="Tu nombre" autocomplete="name" />
+              <small class="field-error" id="name-error"></small>
+            </label>
+            <label>
+              <span>Email</span>
+              <input id="email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" />
+              <small class="field-error" id="email-error"></small>
+            </label>
+            <label>
+              <span>Mensaje</span>
+              <textarea id="message" name="message" rows="5" placeholder="Cuéntame sobre tu proyecto"></textarea>
+              <small class="field-error" id="message-error"></small>
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer glass-card">
+      <div>
+        <p>© 2026 LaraTek. Todos los derechos reservados.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#inicio" class="back-to-top">Volver arriba</a>
+      </div>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+@keyframes auroraShift {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(2%, 1%, 0) scale(1.05);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.18);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(127, 0, 255, 0.34);
+  }
+}
+
+.hero-visual {
+  animation: floatCard 8s ease-in-out infinite;
+}
+
+.profile-frame {
+  animation: glowPulse 5s ease-in-out infinite;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.03);
+}
+
+.project-image {
+  transition: transform 260ms ease;
+}
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple 600ms linear;
+  background: rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.mouse-spotlight {
+  position: fixed;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(0, 242, 254, 0.14), transparent 65%);
+  filter: blur(20px);
+  transform: translate(-50%, -50%);
+  z-index: 0;
+}
